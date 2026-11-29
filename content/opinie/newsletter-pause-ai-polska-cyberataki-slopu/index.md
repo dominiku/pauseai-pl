@@ -17,7 +17,8 @@ Były to rozsądne założenia jeszcze w czerwcu w 2026 roku. Gigantyczne postę
 
 Tempo wdzierania się AI do systemów cyfrowych [podsumował](https://www.linkedin.com/in/michal-sajdak/) Michał Sajdak, redaktor naczelny portalu [sekurak](https://sekurak.pl/), serwisu zajmującego się bezpieczeństwem IT: 
 > pierwszy raz w historii nie nadążam z obsługą wszystkich incydentów / wycieków, które zgłaszają czytelnicy
- , napisał. W tym tygodniu informował o incydentach cyberbezpieczeństwa, których ofiarą padła sieć Deichmann, holenderski instytut DIVD, menadżer haseł 1Password a także producenci oprogramowania medycznego i dostawcy IT.
+ 
+, napisał. W tym tygodniu informował o incydentach cyberbezpieczeństwa, których ofiarą padła sieć Deichmann, holenderski instytut DIVD, menadżer haseł 1Password a także producenci oprogramowania medycznego i dostawcy IT.
 
 Oprócz cyberbezpieczeństwa, AI staje się coraz ważniejszą częścią rynku sztuki. Atari Homebrew Awards, konkurs dla twórców gier na konsole retro, [musiał zostać odwołany](https://ithardware.pl/aktualnosci/ai_zalewa_swiat_gier_retro_konkurs_atari_odwolany-56547.html) ze względu na dużą liczbę gier tworzonych przy użyciu AI. Inicjator wydarzenia, James Earl O'Brien, szacował ich udział na ponad 90% i wskazywał, że niektórzy programiści są w stanie tworzyć po 10 gier tygodniowo. Dzień po odwołaniu konkursu serwis streamingowy Tidal zapowiedział [zakazał](https://www.macrumors.com/2026/11/24/tidal-ai-music-ban/) wgrywania na platformę muzyki wygenerowanej przez AI, ponieważ prawie połowa treści wgranych w ciągu ostatnich 3 miesięcy powstała w ten sposób. Sam fakt, że ludzie wysyłają tak dużo treści AI, i nie widzą z tym żadnego problemu, może niestety świadczyć o tym, że granica między kreatywnością ludzką a maszynową się zaciera. Im modele będą lepsze i potężniejsze tym będzie ona mniej widoczna.
 
