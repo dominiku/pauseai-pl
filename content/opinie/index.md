@@ -14,3 +14,7 @@ Dlaczego przedstawiciele branży AI mówią o ryzyku egzystencjalnym, a mimo to 
 
 ### [Newsletter Pause AI - Polska: IPO, IPO i po IPO->](newsletter-pause-ai-polska-ipo-ipo-i-po-ipo/)
 (od 15.11.2026 r. do 22.11.2026 r.) Podczas gdy Anthropic zyskuje niewyobrażalne sumy pieniędzy i rozwiązuje największe problemy matematyczne w historii ludzkości, presja biznesowa spotyka się z coraz większym społecznym oporem. Czy będzie go wystarczająco dużo?
+
+
+### [Newsletter Pause AI - Polska: Cyberataki slopu->](newsletter-pause-ai-polska-cyberataki-slopu/)
+(od 23.11.2026 r. do 29.11.2026 r.) Nowy gatunek wpycha się do naszego życia coraz uporczywiej, powoduje problemy z niebezpieczeństwem i generuje masę treści nieodróżnialnej od ludzkiej. Jeśli go nie powstrzymamy, może być za późno. Warto jednak już dziś zacząć przygotowywać się na niektóre katastroficzne scenariusze.
