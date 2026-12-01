@@ -28,8 +28,7 @@ AI może przynieść i przynosi realne, ogromne korzyści np. w medycynie, ale m
 
 [**37%**](https://www.niradata.com/omnibus-spring-2026-superintelligent-ai-development/) Polaków jest za całkowitym zakazem rozwoju AI lub jego zatrzymaniem, dopóki nie zostanie udowodnione, że jest on bezpieczny
 
-[**72%**](https://pauseai.info/polls-and-surveys) obywateli chce, aby rządy spowolniły rozwój AI.
-
+[**59%**](https://businessinsider.com.pl/technologie/nowe-technologie/sztuczna-inteligencja-budzi-niepokoj-polakow-sondaz-pokazuje-skale-obaw/7z15et1) Polaków uważa, że AI stanowi zagrożenie dla ludzkości
 <br>
 
 Państwa średnie, takie jak Polska, nie mają żadnego interesu w uczestniczeniu w wyścigu o superinteligentną sztuczną inteligencje. Wręcz przeciwnie: wraz z rekurencyjnym samodoskonaleniem się tych systemów, to pozycja dominujących graczy się utrwali. 
