@@ -33,6 +33,5 @@ AI może przynieść i przynosi realne, ogromne korzyści np. w medycynie, ale m
 <br>
 
 Państwa średnie, takie jak Polska, nie mają żadnego interesu w uczestniczeniu w wyścigu o superinteligentną sztuczną inteligencje. Wręcz przeciwnie: wraz z rekurencyjnym samodoskonaleniem się tych systemów, to pozycja dominujących graczy się utrwali. 
-//## Cytaty
-//<p class="intro">
-Wielu ekspertów i liderów opinii wyraża swoje obawy dotyczące rozwoju AI. Pełna lista zebranych przez nas cytatów znajduje się <a href="https://pauseai.info/quotes">w naszym globalnym serwisie</a>.</p>
+
+Wielu ekspertów i liderów opinii wyraża swoje obawy dotyczące rozwoju AI. Pełna lista zebranych przez nas cytatów znajduje się <a href="https://pauseai.info/quotes">w naszym globalnym serwisie</a>
