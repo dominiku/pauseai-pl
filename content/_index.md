@@ -5,7 +5,7 @@ description = "Zatrzymajmy niekontrolowany rozwój sztucznej inteligencji"
 
 <p class="intro">Wyścig o superinteligentną AI jest zagrożeniem dla ludzkości. Żądamy globalnej przerwy w rozwoju i udostępnianiu przodujących modeli AI.</p>
        
-Liderzy czołowych laboratoriów AI uczestniczą w wyścigu zbrojeń w celu zbudowania superinteligencji AI. Ignorują możliwe konsekwencje dla całej ludzkości, mimo tego, że zdają sobie sprawę z ryzyk. Pogoń za byciem pierwszym na mecie zepchnęła na dalszy plan fundamentalne pytania o bezpieczeństwo i etykę, stawiając nas wszystkich w obliczu nieprzewidywalnego ryzyka.
+Liderzy czołowych laboratoriów AI uczestniczą w wyścigu zbrojeń w celu zbudowania superinteligentnej AI. Nie liczą się z możliwymi konsekwencjami, mimo tego, że doskonale zdają sobie z nich sprawę. Pogoń za zyskami i byciem pierwszym na mecie zepchnęła na dalszy plan fundamentalne pytania o bezpieczeństwo i etykę, stawiając nas wszystkich w obliczu nieprzewidywalnego ryzyka.
 
 AI może przynieść i przynosi realne, ogromne korzyści np. w medycynie, ale może też osłabić naszą demokrację, zdestabilizować gospodarkę i zostać wykorzystana do tworzenia potężnej broni cybernetycznej.
 
@@ -17,7 +17,7 @@ AI może przynieść i przynosi realne, ogromne korzyści np. w medycynie, ale m
     </div>
     <div class="six columns">
     <h2>Nasze postulaty</h2>
-    <p>W 2020 r. eksperci sądzili, że do AGI zostało ponad 35 lat. Najnowsze przełomy pokazują, że możemy być już bardzo blisko. Superinteligencja może być zaledwie jedną innowacją dalej — dlatego powinniśmy postępować ostrożnie.</p>
+    <p>W 2020 r. eksperci sądzili, że do powstania generalnej sztucznej inteligencji zostało ponad 35 lat. Najnowsze przełomy pokazują, że możemy być już bardzo blisko. Superinteligencja może być zaledwie jedną innowacją dalej — dlatego powinniśmy postępować ostrożnie.</p>
     <a href="/postulaty" class="btn ghost">Przeczytaj nasze postulaty</a>.
     </div>
 </div>
@@ -26,11 +26,13 @@ AI może przynieść i przynosi realne, ogromne korzyści np. w medycynie, ale m
 
 ## Kilka statystyk
 
-[**86%**](https://pauseai.info/polls-and-surveys) naukowców zajmujących się AI uważa, że problem alignmentu jest realny i ważny.
+[**37%**](https://www.niradata.com/omnibus-spring-2026-superintelligent-ai-development/) Polaków jest za całkowitym zakazem rozwoju AI lub jego zatrzymaniem, dopóki nie zostanie udowodnione, że jest on bezpieczny
 
 [**72%**](https://pauseai.info/polls-and-surveys) obywateli chce, aby rządy spowolniły rozwój AI.
 
 <br>
 
-## Cytaty
-<p class="intro">Wielu ekspertów i liderów opinii wyraża swoje obawy dotyczące rozwoju AI. Pełna lista zebranych przez nas cytatów znajduje się <a href="https://pauseai.info/quotes">w naszym globalnym serwisie</a>.</p>
+Państwa średnie, takie jak Polska, nie mają żadnego interesu w uczestniczeniu w wyścigu o superinteligentną sztuczną inteligencje. Wręcz przeciwnie: wraz z rekurencyjnym samodoskonaleniem się tych systemów, to pozycja dominujących graczy się utrwali. 
+//## Cytaty
+//<p class="intro">
+Wielu ekspertów i liderów opinii wyraża swoje obawy dotyczące rozwoju AI. Pełna lista zebranych przez nas cytatów znajduje się <a href="https://pauseai.info/quotes">w naszym globalnym serwisie</a>.</p>
