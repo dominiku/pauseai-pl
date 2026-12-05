@@ -9,11 +9,11 @@ Zrozumienie dlaczego AI może stanowić ryzyko nie jest łatwe. Technologia sztu
 
 ## W naszym serwisie
 
-### [Przeczytaj o zagrożeniach >](ryzyka/)
-Wiele laboratoriów AI i ekspertów zgadza się: AI może doprowadzić do końca ludzkości.
-
 ### [Jak i dlaczego AI mogłaby nas zabić >](ryzyka-egzystencjalne/)
-Wstrzymajmy rozwój najpotężniejszych systemów ogólnej AI, dopóki nie będziemy wiedzieć, jak uczynić je bezpiecznymi. To musi wydarzyć się na poziomie międzynarodowym najszybciej jak to możliwe.
+Wstrzymajmy rozwój najpotężniejszych systemów ogólnej AI, dopóki nie będziemy wiedzieć, jak uczynić je bezpiecznymi. To musi wydarzyć się na poziomie międzynarodowym najszybciej jak to możliwe. 
+
+### [Przeczytaj o pozostałych zagrożeniach >](ryzyka/)
+Wiele laboratoriów AI i ekspertów zgadza się: AI może doprowadzić do końca ludzkości. W powyższym linku znajdują się informacje na temat innych zagrożeń. 
 
 ### [Przeczytaj postulat >](../postulaty/)
 W 2020 r. eksperci sądzili, że do AGI zostało ponad 35 lat. Najnowsze przełomy pokazują, że możemy być już bardzo blisko. Superinteligencja może być zaledwie jedną innowacją dalej — dlatego powinniśmy postępować ostrożnie.
@@ -21,7 +21,7 @@ W 2020 r. eksperci sądzili, że do AGI zostało ponad 35 lat. Najnowsze przeło
 ### [Ile mamy czasu? >](dlaczego-trzeba-dzialac-teraz/)
 Zbyt mało ludzi jest dobrze poinformowanych o potencjalnych zagrożeniach związanych z AI. Informuj innych i pomóż zatrzymać ten wyścig na dno.
 
-### [Najnowsze możliwości AI w porównaniu z ludźmi >](mozliwosci-ai/)
+### [Możliwości AI w porównaniu z ludźmi >](mozliwosci-ai/)
 Jak inteligentne są najnowsze modele AI w porównaniu z ludźmi? Przyjrzyjmy się, jak najbardziej zaawansowane systemy AI wypadają na tle człowieka w różnych dziedzinach. Poniższa lista jest regularnie aktualizowana, aby odzwierciedlać najnowsze osiągnięcia.
 
 ### [Problem – tekst MIRI o zagrożeniu superinteligencją >](problem/)
