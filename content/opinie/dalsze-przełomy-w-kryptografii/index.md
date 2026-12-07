@@ -1,5 +1,5 @@
 +++
-title = "Dalsze przełomy w kryptografii"
+title = "Newsletter Pause AI - Polska: Dalsze przełomy w kryptografii"
 description = "W minionym tygodniu narastała dyskusja w związku z przełomami w kryptografii, wynikającymi z dalszego wykładniczego wzrostu potęgi najnowocześniejszych modeli. Firmy technologiczne próbują nas uspokoić za pomocą teatru bezpieczeństwa. Czy zapomnimy, że to one, w pierwszej kolejności, odpowiadają za całe to zamieszanie?"
 +++
 
