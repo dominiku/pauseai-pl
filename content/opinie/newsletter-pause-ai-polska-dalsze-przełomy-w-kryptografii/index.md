@@ -3,7 +3,7 @@ title = "Newsletter Pause AI - Polska: Dalsze przełomy w kryptografii"
 description = "W minionym tygodniu narastała dyskusja w związku z przełomami w kryptografii, wynikającymi z dalszego wykładniczego wzrostu potęgi najnowocześniejszych modeli. Firmy technologiczne próbują nas uspokoić za pomocą teatru bezpieczeństwa. Czy zapomnimy, że to one, w pierwszej kolejności, odpowiadają za całe to zamieszanie?"
 +++
 
-**W minionym tygodniu narastała dyskusja w związku z przełomami w kryptografii, wynikającymi z dalszego wykładniczego wzrostu potęgi najnowocześniejszych modeli. Firmy technologiczne próbują nas uspokoić za pomocą teatru bezpieczeństwa. Czy zapomnimy, że to one, w pierwszej kolejności, odpowiadają za całe to zamieszanie?**
+**(30.11.2026 r. do 06.12.2026 r. ) W minionym tygodniu narastała dyskusja w związku z przełomami w kryptografii, wynikającymi z dalszego wykładniczego wzrostu potęgi najnowocześniejszych modeli. Firmy technologiczne próbują nas uspokoić za pomocą teatru bezpieczeństwa. Czy zapomnimy, że to one, w pierwszej kolejności, odpowiadają za całe to zamieszanie?**
 
 W odpowiedzi na wykładniczo rosnące możliwości sztucznej inteligencji prezes Anthropic napisał sequel do „Musimy miarkować czołówkę AI” pt. „[Musimy miarkować czołówkę AI cz. 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)”. Tekst proponuje 5 regulacji prawnych dotyczących czołowych modeli AI:
 
