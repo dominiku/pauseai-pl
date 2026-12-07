@@ -18,3 +18,6 @@ Dlaczego przedstawiciele branży AI mówią o ryzyku egzystencjalnym, a mimo to 
 
 ### [Newsletter Pause AI - Polska: Cyberataki slopu->](newsletter-pause-ai-polska-cyberataki-slopu/)
 (od 23.11.2026 r. do 29.11.2026 r.) Nowy gatunek wpycha się do naszego życia coraz uporczywiej, powoduje problemy z niebezpieczeństwem i generuje masę treści nieodróżnialnej od ludzkiej. Jeśli go nie powstrzymamy, może być za późno. Warto jednak już dziś zacząć przygotowywać się na niektóre katastroficzne scenariusze.
+
+### [Newsletter Pause AI - Polska: Cyberataki slopu->](newsletter-pause-ai-polska-cyberataki-slopu/)
+ (30.11.2026 r. do 06.12.2026 r. ) W minionym tygodniu narastała dyskusja w związku z przełomami w kryptografii, wynikającymi z dalszego wykładniczego wzrostu potęgi najnowocześniejszych modeli. Firmy technologiczne próbują nas uspokoić za pomocą teatru bezpieczeństwa. Czy zapomnimy, że to one, w pierwszej kolejności, odpowiadają za całe to zamieszanie?
