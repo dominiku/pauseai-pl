@@ -39,7 +39,7 @@ Przechodząc do Polski, premier Donald Tusk w dniach 7–9 grudnia odwiedził Ch
  
 > Pracujemy nad szczytem AI w Polsce i będziemy rozmawiali z autorytetami, głównie naukowymi, ale także z politykami, nad ustanowieniem globalnego systemu bezpieczeństwa, jeśli chodzi o sztuczną inteligencję. **Władze chińskie wyraziły jednoznacznie zainteresowanie uczestniczeniem w projekcie globalnego systemu bezpieczeństwa**. I usłyszałem zapewnienie, dla nas bardzo ważne, że Chiny są zwolennikiem regulacji globalnych, tak aby sztuczna inteligencja nie wymknęła się spod kontroli
  
-- powiedział Tusk.
+– powiedział Tusk.
  
 Polska, będąc 20. gospodarką świata i mając dobre relacje z Waszyngtonem, Brukselą i Pekinem, może być łącznikiem i facylitatorem globalnego porozumienia w sprawie pauzy. Nie można tej szansy zmarnować.
  
