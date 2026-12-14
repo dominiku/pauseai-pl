@@ -21,3 +21,6 @@ Dlaczego przedstawiciele branży AI mówią o ryzyku egzystencjalnym, a mimo to 
 
 ### [Newsletter Pause AI - Polska: Dalsze przełomy w kryptografii->](newsletter-pause-ai-polska-dalsze-przelomy-w-kryptografii)
  (30.11.2026 r. do 06.12.2026 r. ) W minionym tygodniu narastała dyskusja w związku z przełomami w kryptografii, wynikającymi z dalszego wykładniczego wzrostu potęgi najnowocześniejszych modeli. Firmy technologiczne próbują nas uspokoić za pomocą teatru bezpieczeństwa. Czy zapomnimy, że to one, w pierwszej kolejności, odpowiadają za całe to zamieszanie?
+
+### [Newsletter Pause AI - Polska: Niekończący się adwent->](newsletter-pause-ai-polska-niekonczacy-sie-adwent)
+(od 07.12.2026 r. do 13.12.2026 r.) Gdy część branży AI domaga się miarkowania, a inna wyścigu, opcją gwarantującą trwałe bezpieczeństwo – egzystencjalne i ekonomiczne – jest jedynie postulat pauzy. Adwent to w tradycji katolickiej okres oczekiwania na apokalipsę (ponowne przyjście Jezusa). Wygląda na to, że technologiczni giganci nie pozwolą nam go zakończyć.
