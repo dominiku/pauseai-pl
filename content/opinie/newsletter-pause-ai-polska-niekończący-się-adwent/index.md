@@ -1,9 +1,9 @@
 +++
 title = "Newsletter Pause AI - Polska: Niekończący się adwent"
-description = "Gdy część branży AI domaga się miarkowania a inna wyścigu, opcją gwarantującą trwałe bezpieczeństwo - egzystencjalne i ekonomiczne - jest jedynie postulat pauzy. Adwent to w tradycji katolickiej okres oczekiwania na apokalipsę (ponowne przyjście Jezusa). Wygląda na to, że technologiczni giganci nie pozwolą nam go zakończyć."
+description = "Gdy część branży AI domaga się miarkowania, a inna wyścigu, opcją gwarantującą trwałe bezpieczeństwo – egzystencjalne i ekonomiczne – jest jedynie postulat pauzy. Adwent to w tradycji katolickiej okres oczekiwania na apokalipsę (ponowne przyjście Jezusa). Wygląda na to, że technologiczni giganci nie pozwolą nam go zakończyć."
 +++
 
-**(od 07.12.2026 r. do 13.12.2026 r.) Gdy część branży AI domaga się miarkowania a inna wyścigu, opcją gwarantującą trwałe bezpieczeństwo - egzystencjalne i ekonomiczne - jest jedynie postulat pauzy. Adwent to w tradycji katolickiej okres oczekiwania na apokalipsę (ponowne przyjście Jezusa). Wygląda na to, że technologiczni giganci nie pozwolą nam go zakończyć.**
+**(od 07.12.2026 r. do 13.12.2026 r.) Gdy część branży AI domaga się miarkowania, a inna wyścigu, opcją gwarantującą trwałe bezpieczeństwo – egzystencjalne i ekonomiczne – jest jedynie postulat pauzy. Adwent to w tradycji katolickiej okres oczekiwania na apokalipsę (ponowne przyjście Jezusa). Wygląda na to, że technologiczni giganci nie pozwolą nam go zakończyć.**
 
 Dario Amodei 10 grudnia 2026 roku został ogłoszony człowiekiem roku tygodnika TIME. Ten sam magazyn przeprowadził z nim wywiad, w trakcie którego Dario przez godzinę [tłumaczył](https://www.youtube.com/watch?v=owfR2IAV-dk), dlaczego, mimo kierowania firmą będącą na czele wyścigu AI, jest ostatnią osobą odpowiedzialną za jej niekontrolowany rozwój.
  
