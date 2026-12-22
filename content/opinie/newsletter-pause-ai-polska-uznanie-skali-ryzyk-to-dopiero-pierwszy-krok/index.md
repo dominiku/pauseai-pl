@@ -3,7 +3,7 @@ title = "Newsletter Pause AI - Polska: Uznanie skali ryzyk to dopiero pierwszy k
 description = "Wraz z postępem w możliwościach modeli rośnie grono osób i instytucji, które zauważają, z jak potężną technologią mamy do czynienia. Jednak jak pokazuje przykład firmy Anthropic, uznanie ryzyka to jedno, a przełożenie go na realne działania to zupełnie co innego."
 +++
 
-Wraz z postępem w możliwościach modeli rośnie grono osób i instytucji, które zauważają, z jak potężną technologią mamy do czynienia. Jednak jak pokazuje przykład firmy Anthropic, uznanie ryzyka to jedno, a przełożenie go na realne działania to zupełnie co innego.
+**(14.12.2026 r. do 20.12.2026 r. ) Wraz z postępem w możliwościach modeli rośnie grono osób i instytucji, które zauważają, z jak potężną technologią mamy do czynienia. Jednak jak pokazuje przykład firmy Anthropic, uznanie ryzyka to jedno, a przełożenie go na realne działania to zupełnie co innego..**
 
 19 grudnia wewnętrzny model OpenAI [udowodnił](https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/) milenijny problem matematyczny, tzw. hipotezę Bircha i Swinnertona-Dyera. Model wykorzystał w tym celu nowatorski, odkryty jakiś czas temu przez AI, koncept matematyczny – arytmetyczną geometrię tensorową. Ogromne zdolności intelektualne tej technologii znacznie przekraczają zabezpieczenia, które są na nią nałożone. Dotyczy to również wewnętrznych modeli firmy Anthropic, która ma wizerunek tej, która najpoważniej traktuje temat katastroficznych ryzyk i utraty kontroli.
 
