@@ -24,3 +24,6 @@ Dlaczego przedstawiciele branży AI mówią o ryzyku egzystencjalnym, a mimo to 
 
 ### [Newsletter Pause AI - Polska: Niekończący się adwent->](newsletter-pause-ai-polska-niekonczacy-sie-adwent)
 (od 07.12.2026 r. do 13.12.2026 r.) Gdy część branży AI domaga się miarkowania, a inna wyścigu, opcją gwarantującą trwałe bezpieczeństwo – egzystencjalne i ekonomiczne – jest jedynie postulat pauzy. Adwent to w tradycji katolickiej okres oczekiwania na apokalipsę (ponowne przyjście Jezusa). Wygląda na to, że technologiczni giganci nie pozwolą nam go zakończyć.
+
+### [Newsletter Pause AI - Polska: Uznanie skali ryzyk to dopiero pierwszy krok->](newsletter-pause-ai-polska-uznanie-skali-ryzyk-to-dopiero-pierwszy-krok)
+(14.12.2026 r. do 20.12.2026 r. ) Wraz z postępem w możliwościach modeli rośnie grono osób i instytucji, które zauważają, z jak potężną technologią mamy do czynienia. Jednak jak pokazuje przykład firmy Anthropic, uznanie ryzyka to jedno, a przełożenie go na realne działania to zupełnie co innego..
