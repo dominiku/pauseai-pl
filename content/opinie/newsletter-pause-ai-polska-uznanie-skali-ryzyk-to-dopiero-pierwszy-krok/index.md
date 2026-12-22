@@ -23,7 +23,7 @@ Tego samego dnia naukowy panel doradczy unijnego urzędu ds. AI (działający na
 
 > Należy opracować narzędzia i mechanizmy, które umożliwiłyby ograniczenie automatyzacji prac B+R nad AI oraz ograniczenie, a w razie potrzeby wstrzymanie rozwoju możliwości czołowych AI do czasu, aż wystarczające dowody potwierdzą, że bezpieczeństwo jest zachowane.
 
-Wśród ludzi pracujących nad dokumentem był nasz członek, Jakub Growiec.
+Wśród ludzi pracujących nad dokumentem był nasz członek, prof. Jakub Growiec.
 
 18 grudnia [zrezygnował](https://x.com/NeelNanda5/status/2134011578966216936) lider zespołu ds. interpretowalności w Google DeepMind, Neel Nanda. We wpisie na X napisał:
 
