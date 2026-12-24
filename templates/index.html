@@ -2,6 +2,7 @@
 
 {% block title %}{{ section.title | default(value=config.title) }}{% endblock %}
 {% block description %}{{ section.description | default(value=config.description) | default(value="") }}{% endblock %}
+{% if section.date %}{{ section.date | date(format="%d.%m.%Y") }}{% endif %}
 
 {% block content %}
 {% include "partials/hero.html" %}
