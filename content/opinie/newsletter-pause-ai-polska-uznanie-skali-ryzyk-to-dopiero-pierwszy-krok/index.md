@@ -1,6 +1,7 @@
 +++
 title = "Newsletter Pause AI - Polska: Uznanie skali ryzyk to dopiero pierwszy krok"
 description = "Wraz z postępem w możliwościach modeli rośnie grono osób i instytucji, które zauważają, z jak potężną technologią mamy do czynienia. Jednak jak pokazuje przykład firmy Anthropic, uznanie ryzyka to jedno, a przełożenie go na realne działania to zupełnie co innego."
+date = "2026-12-22"
 +++
 
 **(14.12.2026 r. do 20.12.2026 r. ) Wraz z postępem w możliwościach modeli rośnie grono osób i instytucji, które zauważają, z jak potężną technologią mamy do czynienia. Jednak jak pokazuje przykład firmy Anthropic, uznanie ryzyka to jedno, a przełożenie go na realne działania to zupełnie co innego..**
