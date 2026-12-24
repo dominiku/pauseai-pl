@@ -22,6 +22,7 @@ collections:
       - { name: home, label: Strona główna, file: content/_index.md, fields: &page_fields [
           { name: title, label: Tytuł, widget: string },
           { name: description, label: Opis (SEO), widget: text, required: false },
+          { name: date, label: Data, widget: datetime, format: "YYYY-MM-DD", date_format: "DD.MM.YYYY", time_format: false, required: false },
           { name: body, label: Treść, widget: richtext, modes: [raw] }
         ] }
       - { name: wiedza, label: Wiedza, file: content/wiedza/index.md, fields: *page_fields }
