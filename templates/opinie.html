@@ -37,6 +37,7 @@
 {% block content %}
 <div class="container">
   <h1>{{ section.title }}</h1>
+  <p><a href="{{ get_url(path='opinie/rss.xml', trailing_slash=false) }}">Subskrybuj przez RSS</a></p>
   {{ section.content | safe }}
 
   <div class="tiles">
@@ -48,7 +49,5 @@
     </a>
     {% endfor %}
   </div>
-
-  <p><a href="{{ get_url(path='opinie/rss.xml', trailing_slash=false) }}">Subskrybuj przez RSS</a></p>
 </div>
 {% endblock %}
