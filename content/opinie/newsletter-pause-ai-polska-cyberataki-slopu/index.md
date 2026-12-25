@@ -1,6 +1,7 @@
 +++
 title = "Newsletter Pause AI - Polska: Cyberataki slopu"
 description = "Nowy gatunek wpycha się do naszego życia coraz uporczywiej, powoduje problemy z cyberbezpieczeństwem i generuje masę treści nieodróżnialnej od ludzkiej. Jeśli go nie powstrzymamy, może być za późno. Warto jednak już dziś zacząć przygotowywać się na niektóre katastroficzne scenariusze."
+date = "2026-11-29"
 +++
 
 **(od 23.11.2026 r. do 29.11.2026 r.) Nowy gatunek wpycha się do naszego życia coraz uporczywiej, powoduje problemy z cyberbezpieczeństwem i generuje masę treści nieodróżnialnej od ludzkiej. Jeśli go nie powstrzymamy, może być za późno. Warto jednak już dziś zacząć przygotowywać się na niektóre katastroficzne scenariusze.**
