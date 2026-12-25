@@ -642,3 +642,8 @@ td:last-child {
 .social a:hover {
   opacity: .7;
 }
+
+.social svg {
+  width: 0.875em;
+  height: 0.875em;
+}
