@@ -3,6 +3,9 @@ title = "PauseAI Polska"
 description = "Działamy na rzecz międzynarodowego wstrzymania prac nad niebezpieczną sztuczną inteligencją, dopóki nie będziemy w stanie uczynić jej bezpieczną."
 default_language = "pl"
 
+generate_feeds = false
+feed_filenames = ["rss.xml"]
+
 compile_sass = false
 build_search_index = false
 
