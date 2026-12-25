@@ -1,6 +1,7 @@
 +++
 title = "Newsletter Pause AI - Polska: Dalsze przełomy w kryptografii"
 description = "W minionym tygodniu narastała dyskusja w związku z przełomami w kryptografii, wynikającymi z dalszego wykładniczego wzrostu potęgi najnowocześniejszych modeli. Firmy technologiczne próbują nas uspokoić za pomocą teatru bezpieczeństwa. Czy zapomnimy, że to one, w pierwszej kolejności, odpowiadają za całe to zamieszanie?"
+date = "2026-12-07"
 +++
 
 **(30.11.2026 r. do 06.12.2026 r. ) W minionym tygodniu narastała dyskusja w związku z przełomami w kryptografii, wynikającymi z dalszego wykładniczego wzrostu potęgi najnowocześniejszych modeli. Firmy technologiczne próbują nas uspokoić za pomocą teatru bezpieczeństwa. Czy zapomnimy, że to one, w pierwszej kolejności, odpowiadają za całe to zamieszanie?**
