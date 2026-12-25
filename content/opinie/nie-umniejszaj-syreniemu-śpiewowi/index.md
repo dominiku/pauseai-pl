@@ -1,6 +1,6 @@
 +++
 title = "Nie umniejszaj syreniemu śpiewowi"
-description = "W niedawnym wpisie na X, Charbel-Raphael Segerie (dyrektor francuskiego Centrum Bezpieczeństwa Sztucznej Inteligencji) [napisał](https://x.com/CRSegerie/status/2135026758810534314?s=20):\n\n> Większość ludzi nie chce świata, w którym maszyny wykonują całą pracę. Ja też nie. \n\n> Mnie ekscytuje coś nudniejszego: dzisiejsza AI, rzeczywiście wykorzystywana wszędzie, naprawiająca instytucje, które ledwo działają.\n\nCzy maszyny wykonujące “całą pracę” faktycznie nie są ekscytującą przyszłością?"
+description = "W niedawnym wpisie na X, Charbel-Raphael Segerie (dyrektor francuskiego Centrum Bezpieczeństwa Sztucznej Inteligencji) [napisał](https://x.com/CRSegerie/status/2135026758810534314?s=20):\n\n\"Większość ludzi nie chce świata, w którym maszyny wykonują całą pracę. Ja też nie.  Mnie ekscytuje coś nudniejszego: dzisiejsza AI, rzeczywiście wykorzystywana wszędzie, naprawiająca instytucje, które ledwo działają.\"\n\nCzy maszyny wykonujące “całą pracę” faktycznie nie są ekscytującą przyszłością?"
 date = "2026-12-25"
 +++
 
