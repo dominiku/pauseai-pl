@@ -1,6 +1,7 @@
 +++
 title = "Newsletter Pause AI - Polska: Niekończący się adwent"
 description = "Gdy część branży AI domaga się miarkowania, a inna wyścigu, opcją gwarantującą trwałe bezpieczeństwo – egzystencjalne i ekonomiczne – jest jedynie postulat pauzy. Adwent to w tradycji katolickiej okres oczekiwania na apokalipsę (ponowne przyjście Jezusa). Wygląda na to, że technologiczni giganci nie pozwolą nam go zakończyć."
+date = "2026-12-14"
 +++
 
 **(od 07.12.2026 r. do 13.12.2026 r.) Gdy część branży AI domaga się miarkowania, a inna wyścigu, opcją gwarantującą trwałe bezpieczeństwo – egzystencjalne i ekonomiczne – jest jedynie postulat pauzy. Adwent to w tradycji katolickiej okres oczekiwania na apokalipsę (ponowne przyjście Jezusa). Wygląda na to, że technologiczni giganci nie pozwolą nam go zakończyć.**
