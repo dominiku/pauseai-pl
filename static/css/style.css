@@ -633,8 +633,8 @@ td:last-child {
 .social {
   display: flex;
   justify-content: center;
-  gap: 1.5rem;
-  font-size: 1.6rem;
+  gap: 1.7rem;
+  font-size: 2.0rem;
 }
 .social a {
   color: inherit;
