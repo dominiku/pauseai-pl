@@ -1,6 +1,7 @@
 +++
 title = "Newsletter Pause AI - Polska: IPO, IPO i po IPO"
 description = "Podczas gdy Anthropic zyskuje niewyobrażalne sumy pieniędzy i rozwiązuje największe problemy matematyczne w historii ludzkości, presja biznesowa spotyka się z coraz większym społecznym oporem. Czy będzie go wystarczająco dużo?"
+date = "2026-11-22"
 +++
 
 **(od 16.11.2026 r. do 22.11.2026 r.) Podczas gdy Anthropic zyskuje niewyobrażalne sumy pieniędzy i rozwiązuje największe problemy matematyczne w historii ludzkości, presja biznesowa spotyka się z coraz większym społecznym oporem. Czy będzie go wystarczająco dużo?**
