@@ -7,7 +7,7 @@ date = "2026-12-25"
 W niedawnym wpisie na X, Charbel-Raphael Segerie (dyrektor francuskiego Centrum Bezpieczeństwa Sztucznej Inteligencji) [napisał](https://x.com/CRSegerie/status/2135026758810534314?s=20):
 
 > Większość ludzi nie chce świata, w którym maszyny wykonują całą pracę. Ja też nie. 
-
+>
 > Mnie ekscytuje coś nudniejszego: dzisiejsza AI, rzeczywiście wykorzystywana wszędzie, naprawiająca instytucje, które ledwo działają.
 
 Jest to jego opinia i jest do niej jak najbardziej uprawniony. Jednak przywodzi na myśl retorykę “albo jesteś z nami, albo przeciw nam”: opinię naginającą rzeczywistość do poglądów politycznych. Cytując [Yudkowskiego](https://www.lesswrong.com/posts/9weLK2AJ9JEt2Tt8f/politics-is-the-mind-killer):
