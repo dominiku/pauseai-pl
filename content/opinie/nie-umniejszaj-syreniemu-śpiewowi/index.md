@@ -32,4 +32,4 @@ Co w takim razie jest wystarczająco mocnym fundamentem, takim na którym można
 
 A czym jest ryzyko egzystencjalne? O tym szerzej już w innym poście. Na dziś tylko dwa linki: słynne 22 słów o ryzyku egzystencjalnym podpisane przez bardzo wielu prominentnych ludzi: [https\://aistatement.com/work/statement-on-ai-extinction-risk](https://aistatement.com/work/statement-on-ai-extinction-risk) oraz Katja Grace z opinią \~przeciwną do mojej: [https\://blog.aiimpacts.org/cp/196280032](https://blog.aiimpacts.org/cp/196280032)
 
-Piotr Zaborszczyk
+_Piotr Zaborszczyk_
