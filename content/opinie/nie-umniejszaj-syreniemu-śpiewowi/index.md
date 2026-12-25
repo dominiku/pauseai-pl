@@ -17,8 +17,11 @@ Jest to jego opinia i jest do niej jak najbardziej uprawniony. Jednak przywodzi 
 Czy maszyny wykonujące “całą pracę” faktycznie nie są ekscytującą przyszłością? W krótkim terminie i zaimplementowane niewłaściwie mogłoby to wyglądać podobnie do zwykłego wysokiego bezrobocia: ludzie wokół Ciebie oraz być może Ty sam tracicie pracę i Wasza sytuacja finansowa się pogarsza, bez jasnych perspektyw na poprawę. Ale długoterminowo i zaimplementowane poprawnie? Przyszłość z potężną, bezpieczną AI spełniającą każde nasze życzenie **jest** ekscytująca. To właśnie syreni śpiew, który pcha firmy rozwijające ogólną sztuczną inteligencję do przodu: “pomyślcie tylko o potencjale!” – mówią.
 
 A potencjał naprawdę może być ekscytujący: 
+
 **medycyna**: bezprecedensowy rozwój medycyny prowadzący do wyleczenia większości lub wszystkich chorób, medyczna nieśmiertelność, być może cofanie objawów starzenia; wieczna młodość i wieczne zdrowie.
+
 **materialny poziom życia**: nigdy więcej problemów z drogimi mieszkaniami (roboty będą mogły budować, nie żądając pensji), nigdy więcej niedożywienia (roboty będą mogły produkować i rozwozić jedzenie, nie żądając pensji) i tak dalej…
+
 **powrót do korzeni**: obecna gospodarka często wymusza ekonomicznie mieszkanie w dużych miastach, długie okresy samotnej nauki (“przez pięć lat stron tysiące, młodość w bibliotekach”), często monotonną i niesatysfakcjonującą pracę (“praca, która miała być moim powołaniem, okazała się udręką za grosze”). Jak dehumanizująca może być praca w fabrykach, możemy zobaczyć w filmie Chaplina “Modern Times” z 1936 roku. Zrzucając dehumanizujące i monotonne prace na AI, moglibyśmy więcej czasu spędzać “dotykając trawy” i śpiewając w grupie przy ognisku: naturalne aktywności dla homo sapiens, którymi nasz gatunek cieszył się przez dziesiątki tysięcy lat.
 i wiele innych.
 
