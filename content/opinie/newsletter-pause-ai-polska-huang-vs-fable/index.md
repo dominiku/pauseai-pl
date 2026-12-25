@@ -1,6 +1,7 @@
 +++
 title = "Newsletter Pause AI - Polska: Huang vs Fable"
 description = "Nowy model i nadchodzące IPO Anthropica, obawy o szybszy o termin nadejścia superinteligentnej AI oraz dodatkowe pytania o możliwość globalnego porozumienia w związku z aferą prezesa Nvidii."
+date = "2026-11-15"
 +++
 
 **(09.11.2026 r. do 15.11.2026 r.) Nowy model i nadchodzące IPO Anthropica, obawy o szybszy o termin nadejścia superinteligentnej AI oraz dodatkowe pytania o możliwość globalnego porozumienia w związku z aferą wokół byłego już prezesa Nvidii.**
