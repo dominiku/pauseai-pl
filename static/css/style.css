@@ -629,3 +629,16 @@ td:last-child {
   display: table;
   clear: both;
 }
+
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  font-size: 1.6rem;
+}
+.social a {
+  color: inherit;
+}
+.social a:hover {
+  opacity: .7;
+}

@@ -3,12 +3,44 @@
 {% block title %}{{ section.title | default(value=config.title) }}{% endblock %}
 {% block description %}{{ section.description | default(value=config.description) | default(value="") }}{% endblock %}
 
+{% block extra_head %}
+<style>
+  .news {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+  }
+  .news a {
+    padding: 1.25rem;
+    border: 1px solid rgba(128, 128, 128, .35);
+    border-radius: 12px;
+    color: inherit;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+  }
+  .news h3 { margin: 0 0 .5rem; font-size: 1.2rem; }
+  .news p { margin: 0; }
+  .news time { display: block; margin-bottom: .5rem; font-size: .85rem; opacity: .7; }
+</style>
+{% endblock %}
+
 {% block content %}
 {% include "partials/hero.html" %}
 <div class="container">
   {{ section.content | safe }}
+
+  {% set opinie = get_section(path="opinie/_index.md") %}
+  <h2>Najnowsze</h2>
+  <div class="news">
+        {% for page in opinie.pages[:2] %}
+    <a href="{{ page.permalink | safe }}">
+      {% if page.date %}<time datetime="{{ page.date }}">{{ page.date | date(format="%d.%m.%Y") }}</time>{% endif %}
+      <h3>{{ page.title }}</h3>
+      {% if page.description %}<p>{{ page.description }}</p>{% endif %}
+    </a>
+    {% endfor %}
+  </div>
 </div>
 {#% include "partials/slider.html" %#}
 {% endblock %}
-
-
