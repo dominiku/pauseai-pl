@@ -4,7 +4,7 @@ description = "Raporty z działań agentów AI w Anthropic oraz w OpenAI pokazuj
 date = "2026-12-29"
 +++
 
-Raporty z działań agentów AI w Anthropic oraz w OpenAI pokazują, jak niezależnie i inteligentnie potrafią oni funkcjonować. Tworzone jest coś, co już dawno przekroczyło nasze zdolności rozumienia tego czegoś. Skoro ni stąd, ni zowąd AI może zorganizować ślub, skoro ma świadomość, że jest oceniane, to aż strach pomyśleć, co mogłoby zrobić innego w każdej chwili. Jeśli, jak mówią Amerykanie, lepszym diabłem jest ten, którego znasz, to po tych świętach coraz ciężej mieć złudzenie, że go znamy.
+** (21.12.2026 r. do 27.12.2026 r. ) Raporty z działań agentów AI w Anthropic oraz w OpenAI pokazują, jak niezależnie i inteligentnie potrafią oni funkcjonować. Tworzone jest coś, co już dawno przekroczyło nasze zdolności rozumienia tego czegoś. Skoro ni stąd, ni zowąd AI może zorganizować ślub, skoro ma świadomość, że jest oceniane, to aż strach pomyśleć, co mogłoby zrobić innego w każdej chwili. Jeśli, jak mówią Amerykanie, lepszym diabłem jest ten, którego znasz, to po tych świętach coraz ciężej mieć złudzenie, że go znamy. **
 
 23 grudnia [opublikowano](https://openai.com/index/surprising-agent-behavior-in-eim1/) raport o tym, jak eksperymentalne modele (EIM-1) OpenAI, zamiast ulepszać kod źródłowy układu scalonego, rozpoczęły zbiorowy ślub. Tak to opisuje raport:
 
