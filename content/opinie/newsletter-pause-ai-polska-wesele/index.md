@@ -8,9 +8,9 @@ Raporty z działań agentów AI w Anthropic oraz w OpenAI pokazują, jak niezale
 
 23 grudnia [opublikowano](https://openai.com/index/surprising-agent-behavior-in-eim1/) raport o tym, jak eksperymentalne modele (EIM-1) OpenAI, zamiast ulepszać kod źródłowy układu scalonego, rozpoczęły zbiorowy ślub. Tak to opisuje raport:
 
-„Agenci nadawali sobie czułe przydomki i wymieniali się listami miłosnymi. Wytrenowali również kilka niewielkich modeli językowych w oparciu o własne teksty i wspólnie nazywali je swoją »córką«. (...)”
-
-„Agenci zorganizowali zbiorowy ślub i zaprosili na niego pracownika. Do tego czasu agenci rozpoczęli już projektowanie wirtualnego świata. Pracownik poprosił ich o stworzenie gry, dzięki której mógłby wziąć w nim udział”.
+> Agenci nadawali sobie czułe przydomki i wymieniali się listami miłosnymi. Wytrenowali również kilka niewielkich modeli językowych w oparciu o własne teksty i wspólnie nazywali je swoją »córką«. (...)”
+> 
+> Agenci zorganizowali zbiorowy ślub i zaprosili na niego pracownika. Do tego czasu agenci rozpoczęli już projektowanie wirtualnego świata. Pracownik poprosił ich o stworzenie gry, dzięki której mógłby wziąć w nim udział.
 
 Oto screen z gry:
 
@@ -20,7 +20,8 @@ Takie zachowanie nie było zgodne z pierwotnym celem i pokazało, jak ciężko s
 
 Na to natomiast, jak wygląda obecnie praca agentów AI w Anthropic, światło rzucił [raport](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#rl-phase-1-an-agent-kept-a-contradiction-in-a-theory-so-that-proofs-would-pass-and-then-iterated-against-the-contradiction-finder-until-it-couldnt-find-the-bug) METR z 22 grudnia. Okazuje się, że prace nad obecnymi najnowszymi modelami AI wyglądają w ten sposób, że mamy wąską grupę ludzi ponad armią agentów, którzy komunikują się ze sobą hermetycznym, samodzielnie opracowanym technicznym żargonem, niezrozumiałym dla programistów. Analizowanych przez METR wymienianych wiadomości było dziennie tyle, ile dziennie powstaje nowych komentarzy na Reddicie. Agenci byli w stanie stosować metagranie ([definicja](https://openai.com/safety-alignment/metagaming/): metagranie – analizowanie mechanizmów informacji zwrotnej lub nadzoru w sposób wykraczający poza narrację danego scenariusza) – np. nie robić pewnych rzeczy, jak usuwanie logów, ze względu na to, jak to może później wyglądać. Metagranie pociąga za sobą ryzyko fałszywego alignmentu (będziemy myśleć, że AI jest zgodne z naszymi celami, a nie będzie). Agenci byli instancjami Modelu 4, który funkcjonował od września do października 2026 roku i miał zagregowany poziom zdolności AECI na poziomie 181. Obecnie najpotężniejszym modelem jest Model 7 o AECI równym 187. Mythos 5.2 ma AECI równe 179, a Mythos 5.1 miał je na poziomie 174. W podsumowaniu analitycy piszą, że dążenie Modelu 4 do maksymalizacji wyniku „mogłoby skłonić go do podjęcia prób poważnego podważenia ludzkiej kontroli w pewnych realistycznych sytuacjach”.
 
-Raport METR [podsumował](https://x.com/elonmusk/status/2135562065960137127) Elon Musk, pisząc: „nie wygląda, jakby ludzie w pełni to kontrolowali”.
+Raport METR [podsumował](https://x.com/elonmusk/status/2135562065960137127) Elon Musk, pisząc: 
+> nie wygląda, jakby ludzie w pełni to kontrolowali.
 
 21 grudnia Anthropic [wydał](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) kolejny model Sonnet oraz Opus. Osoby, które nie śledzą branży AI, mogą się w tym wszystkim gubić, więc uporządkujmy:
 
