@@ -37,7 +37,7 @@ Najnowsze modele Fable i Mythos miały premierę 9 listopada 2026 roku. Wcześni
 
 | Metryka | Fable 5.2 | Opus 5.6 | Sonnet 5.6 |
 |---|---|---|---|
-| Terminal-Bench-Science 0.1 | 74,6% | 79,3% | 47,9% |
+| Terminal-Bench-Science 0.1 | 74,6% | 79,3% | 74,9% |
 | FrontierCode 2.0 Main | 50,2% | 57,6% | 52,1% |
 
 Korporacja wprowadziła pewne restrykcje dotyczące używania najnowszych modeli Opus i Sonnet do badań nad pretreningiem AI, aby spowolnić prace badawczo-rozwojowe innych graczy. „Nie chcę, aby Claude pomagał w tworzeniu niebezpiecznych modeli pozbawionych zabezpieczeń ani aby napędzał eksplozję inteligencji, której ludzie nie byliby w stanie kontrolować” – powiedział główny architekt w Anthropic, Sam McCandlish. Gdy użytkownik dokona zapytania dotyczącego prac nad pretreningiem, to automatycznie zostanie przełączony na słabszą wersję. Nie wiadomo, co oznacza używanie AI w celu pretreningu AI. Czy np. zapytania o pewne właściwości matematyczne w dużych modelach językowych są objęte tą restrykcją? Można podejrzewać, że tak jest. Jednocześnie [pojawiły](https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models) się informacje z serwisu informacyjnego Axios o tym, że OpenAI i Anthropic sprzedają wyłączny dostęp do najpotężniejszych modeli pewnym dużym graczom.
