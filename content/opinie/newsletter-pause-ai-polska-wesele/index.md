@@ -1,7 +1,7 @@
 +++
 title = "Newsletter Pause AI - Polska: Wesele"
 description = "Raporty z działań agentów AI w Anthropic oraz w OpenAI pokazują jak niezależnie i inteligentnie potrafią one funkcjonować. Tworzone jest coś, co już dawno przekroczyło nasze zdolności rozumienia tego czegoś. Skoro ni stąd, ni zowąd AI może zorganizować ślub, skoro ma świadomość, że jest oceniane, to aż strach pomyśleć, co mogłyby zrobić innego w każdej chwili. Jeśli, jak mówią Amerykanie, lepszym diabłem jest ten, którego znasz, to po tych świętach coraz ciężej mieć złudzenie, że go znamy."
-date = ""
+date = "2026-12-29"
 +++
 
 Raporty z działań agentów AI w Anthropic oraz w OpenAI pokazują, jak niezależnie i inteligentnie potrafią oni funkcjonować. Tworzone jest coś, co już dawno przekroczyło nasze zdolności rozumienia tego czegoś. Skoro ni stąd, ni zowąd AI może zorganizować ślub, skoro ma świadomość, że jest oceniane, to aż strach pomyśleć, co mogłoby zrobić innego w każdej chwili. Jeśli, jak mówią Amerykanie, lepszym diabłem jest ten, którego znasz, to po tych świętach coraz ciężej mieć złudzenie, że go znamy.
